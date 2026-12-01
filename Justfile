@@ -4,6 +4,7 @@ set script-interpreter := [
 	"--quick",
 	"--batch",
 	"-L", ".",
+	"-l", "aoc-2026",
 	"-l"
 ]
 
