@@ -15,3 +15,7 @@ dist/
 
 # Undo-tree save-files
 *.~undo-tree
+
+# Puzzle input
+resources/*
+!resources/test/*
