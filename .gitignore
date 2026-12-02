@@ -19,3 +19,6 @@ dist/
 # Puzzle input
 resources/*
 !resources/test/*
+
+# JUnit reports
+*.xml
