@@ -9,9 +9,9 @@
        (s-trim)
        (s-lines)
        (-frequencies)
-       (-sort (lambda (a b) (funcall compare (cdr a) (cdr b))))
+       (seq-sort-by #'cdr compare)
        (-take 3)
-       (--map (-> it (car) (cl-parse-integer)))
+       (-map (-compose #'cl-parse-integer #'car))
        (apply #'*)))
 
 (defun 2026-1-1 (input)
