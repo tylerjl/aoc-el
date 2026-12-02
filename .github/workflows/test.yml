@@ -22,7 +22,7 @@ jobs:
     name: Run ert tests in a devshell with emacs
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v6
     - uses: DeterminateSystems/nix-installer-action@main
     - run: nix develop path:. --command just test
     - name: Publish Test Report
